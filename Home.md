@@ -35,16 +35,32 @@ The sample size of these games are 200 games, as one can see, the true random pl
 This is a full depth 80 samplesize vs the greedy algorithm used in the first benchmark. It seems there is litle to no luck involved anymore, so now we established an algorithm works against the greedy AI. Now it's time to change the variables and see how the values change. The full depth plays every board untill there is a winner or there is no more moves left. 
 
 ## Agent vs Agent
+### Full depth 80 samplesize vs full depth 160 samplesize
 First it's time to see how a broader size impacts calculation time and scores. I've set the full depth 80 samplesize versus a full depth 160 samplesize.
 This means double the samples.
 
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/fc124073-bedc-4955-9471-a3fe34189a46" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/96cbe2ee-2ad0-40ef-8c94-d4be953c7800" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/6eaa010c-1b67-43c5-8883-335a7777dd6f" height=50% width=50%/>
 
 ## Analysis
-Analysis on full depth Monte 80 samplesize vs Monte 160 samplesize.
+### Full depth 20 samplesize vs full depth 40 samplesize
 
 Following the trend of looking for double
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/fc124073-bedc-4955-9471-a3fe34189a46" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/0d0f8fad-f69d-4dfa-a9bd-20439b1ebf01" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/4e0990b7-f345-47df-a205-a68012952b34" height=50% width=50%/>
+
+###Full depth 80 samplesize vs 10 depth 80 samplesize
+Calculation times and win rate.
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/ceb61681-3e2b-48fe-958b-a00ae9178fca" height=50% width=50%/>
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/2dcb5227-e780-43d6-9008-5b1d7a346c7a" height=50% width=50%/>
+
+
+
+###5 depth 80 samplesize vs 10 depth 40 samplesize
+win rate and calculation time.
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/de19e227-aab8-44c4-ab7e-a23f6031c308" height=50% width=50%/>
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/66a120b1-c7dc-406f-80d5-84ae52a78cd9" height=50% width=50%/>
+
+
+
 
 
 
