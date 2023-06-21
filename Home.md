@@ -4,7 +4,7 @@ In artificial intelligence, an agent is a computer program or system that is des
 Ai comes in many forms, such as Neural Networks, Machine learning and Algorithms. I chose to tackle the problem of connect 5 with Algorithmic agents. 
 In the field of Algorithmic agents there are two famous tree search algorithms to tackle problems in board games called Minimax and Monte Carlo Tree search. They are called Tree searches because the game states can be visualized in a sort of top-down tree with branches as seen below.
 
-![image](https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/56d506f7-ec9a-454f-b55a-9278d43ba9fc)
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/56d506f7-ec9a-454f-b55a-9278d43ba9fc" height=50% width=50%/>
 
 Image retreived from Philip Muens (2023)
 
@@ -21,16 +21,30 @@ The values which can be measured are as follows
 
 ## Benchmark
 As connect 5 is a game which can have a result of either a win or a loss in one move at the correct time, I thought of benchmarking a true random vs a greedy algorithm to see if there is luck involved or an algorithm can be trained.
-![image](https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/c91ebd8c-7824-4f40-9d34-070dfc0febc9)
+
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/c91ebd8c-7824-4f40-9d34-070dfc0febc9" height=50% width=50%/>
 
 
 The greedy algorithm checks for all moves if it is either directly winning or directly prevents losing, this then in turn plays that move. 
 The sample size of these games are 200 games, as one can see, the true random player "only" had 3 wins which means it had set up a construction where the loss could not be prevented with one move.
 
 
-![image](https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/db06f6f8-cc7f-4dff-bb6b-7ee4c518e8f0)
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/db06f6f8-cc7f-4dff-bb6b-7ee4c518e8f0" height=50% width=50%/> 
 
 
+This is a full depth 80 samplesize vs the greedy algorithm used in the first benchmark. It seems there is litle to no luck involved anymore, so now we established an algorithm works against the greedy AI. Now it's time to change the variables and see how the values change. The full depth plays every board untill there is a winner or there is no more moves left. 
+
+## Agent vs Agent
+First it's time to see how a broader size impacts calculation time and scores. I've set the full depth 80 samplesize versus a full depth 160 samplesize.
+This means double the samples.
+
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/fc124073-bedc-4955-9471-a3fe34189a46" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/96cbe2ee-2ad0-40ef-8c94-d4be953c7800" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/6eaa010c-1b67-43c5-8883-335a7777dd6f" height=50% width=50%/>
+
+## Analysis
+Analysis on full depth Monte 80 samplesize vs Monte 160 samplesize.
+
+Following the trend of looking for double
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/fc124073-bedc-4955-9471-a3fe34189a46" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/0d0f8fad-f69d-4dfa-a9bd-20439b1ebf01" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/4e0990b7-f345-47df-a205-a68012952b34" height=50% width=50%/>
 
 
 
