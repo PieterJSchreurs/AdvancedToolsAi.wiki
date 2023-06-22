@@ -49,25 +49,33 @@ As seen in the first graph, it's the average calculation time per move in a roun
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/fc124073-bedc-4955-9471-a3fe34189a46" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/96cbe2ee-2ad0-40ef-8c94-d4be953c7800" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/6eaa010c-1b67-43c5-8883-335a7777dd6f" height=50% width=50%/>
 
 ## Analysis
-The win rate increased comparatively more in percentages than in the above mentioned scenario. This is probably the case because of the 81 available moves, a random game difference of 80 is more impactful than 20 to 40. The same expectation is concluded on how the calculation time is done. However the average deviation between two times the full depth versus one time full depth 160 is around 2.6 seconds.
+The win rate increased comparatively more in percentages than in the above mentioned scenario. This is probably the case because of the 81 available moves, a random game difference of 80 is more impactful than 20 to 40. The same expectation is concluded on how the calculation time is done. However the average deviation between two times the full depth versus one time full depth 160 is around 2.6 seconds. One thing that stood out is that the amount of games was significantly lower, 12.76 moves per game instead of 19. It seems the algorithm is better in finding a way instead of preventing one.
 
 
 
 ### Full depth 80 samplesize vs 10 depth 80 samplesize
-Calculation times and win rate.
+The first test on how a 10 depth should fare against a full depth. 
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/ceb61681-3e2b-48fe-958b-a00ae9178fca" height=50% width=50%/>
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/2dcb5227-e780-43d6-9008-5b1d7a346c7a" height=50% width=50%/>
 
 
 
 ### 5 depth 80 samplesize vs 10 depth 40 samplesize
+To see how depth and samplesize relates I chose
+I chose this samplesize because a size difference of 40 should be in the middle of 61% and 74% (previous tests) of around.
 win rate and calculation time.
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/de19e227-aab8-44c4-ab7e-a23f6031c308" height=50% width=50%/>
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/66a120b1-c7dc-406f-80d5-84ae52a78cd9" height=50% width=50%/>
 
+## Calculation per move graph
+
+As expected, once the amount of number of moves decreased the calculation per move was declining linearly. 
+Having to calculate 40 moves instead of 80 is around double the speed. The instantaneously ones are the Greedy's agent behaviour of directly playing a winning move vs directly playing a losing move.
+
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/6626e812-bf24-4859-ada3-8574baf4f69b" height=50% width=50%/> 
 
 
+## Conclusion
 
 
 
