@@ -54,11 +54,14 @@ The win rate increased comparatively more in percentages than in the above menti
 
 
 ### Full depth 80 samplesize vs 10 depth 80 samplesize
-The first test on how a 10 depth should fare against a full depth. 
+Testing how a different samplesize influences the outcome and calculation time of a game. 
+
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/ceb61681-3e2b-48fe-958b-a00ae9178fca" height=50% width=50%/>
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/2dcb5227-e780-43d6-9008-5b1d7a346c7a" height=50% width=50%/>
 
-
+## Analysis
+As expected, the full depth is way better, it wins 85% of its matches, than a 10 depth one. However the 10 depth one is on average 4 times faster. 
+This indicates depth size does influence winning. The number of matches which lasted 10 moves or less (the search depth) was 19. 23 rounds had 11 or more moves, 40 rounds had 12, and 52 had 13. It was quite median heavy. Therefore, in the rounds that were even chances, it was a 50/50 win percentage in which it was slightly lucky to get 30 wins.
 
 ### 5 depth 80 samplesize vs 10 depth 40 samplesize
 To see how depth and samplesize relates I chose
@@ -75,6 +78,21 @@ Having to calculate 40 moves instead of 80 is around double the speed. The insta
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/6626e812-bf24-4859-ada3-8574baf4f69b" height=50% width=50%/> 
 
 
+## Improvements
+The algorithm can be made way better, mostly in the evaluation calculations. At the moment it only recognizes a win or a loss for its point total. Additional values for evaluation could include:
+* Piece Count: Evaluate the number of pieces on the board for both players. Typically, having more pieces on the board is advantageous, so you can assign higher values to states where the AI player has more pieces.
+
+* Threats: Detect potential winning positions for both the AI player and the opponent. Assign higher values to states where the AI player has more threats and lower values to states where the opponent has more threats.
+
+* Open Lines: Assess the number of open lines (rows, columns, and diagonals) that can potentially lead to winning combinations. States with more open lines for the AI player can be assigned higher values.
+
+* Connection Strength: Evaluate the strength of connections formed by the AI player's pieces. Consider patterns like pairs, triplets, or quadruplets of adjacent pieces. Assign higher values to states where the AI player has stronger connections.
+
+* Defense: Account for defensive positions that block the opponent's potential winning moves. Assign higher values to states where the AI player has stronger defensive positions.
+
+* Center Control: Give importance to occupying central positions on the board, as they provide more opportunities for expansion and control. Assign higher values to states where the AI player occupies the center.
+
+* Edge Control: Consider the control of edges, which can limit the opponent's options and provide advantageous positions. Assign higher values to states where the AI player controls the edges.
 ## Conclusion
 
 
