@@ -42,6 +42,7 @@ This means double the samples.
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/fc124073-bedc-4955-9471-a3fe34189a46" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/96cbe2ee-2ad0-40ef-8c94-d4be953c7800" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/6eaa010c-1b67-43c5-8883-335a7777dd6f" height=50% width=50%/>
 
 ## Analysis
+As seen in the first graph, it's the average calculation time per move in a round. Calculated by dividing the total time taken per agent by the amount of moves. The grey lines are the difference between Agent 1 and Agent 2. The expectations is that when a samplesize doubles 
 ### Full depth 20 samplesize vs full depth 40 samplesize
 
 Following the trend of looking for double
