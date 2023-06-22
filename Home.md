@@ -60,8 +60,7 @@ win rate and calculation time.
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/de19e227-aab8-44c4-ab7e-a23f6031c308" height=50% width=50%/>
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/66a120b1-c7dc-406f-80d5-84ae52a78cd9" height=50% width=50%/>
 
-<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/7543df6c-9a1d-490a-872e-6e76c23eb3ee" height=50% width=50%/> 
-
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/6626e812-bf24-4859-ada3-8574baf4f69b" height=50% width=50%/> 
 
 
 
