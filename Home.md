@@ -67,8 +67,12 @@ This indicates depth size does influence winning. The number of matches which la
 To see how depth and samplesize relates I chose
 I chose this samplesize because a size difference of 40 should be in the middle of 61% and 74% (previous tests) of around.
 win rate and calculation time.
-<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/de19e227-aab8-44c4-ab7e-a23f6031c308" height=50% width=50%/>
+
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/63b7c56b-2503-47d7-8aec-c742bcc46e18" height=50% width=50%/>
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/66a120b1-c7dc-406f-80d5-84ae52a78cd9" height=50% width=50%/>
+
+## Analysis
+The calculation time was very interesting though, as you can see it is nearly identical for both samples. However the win percentage favors more depth in this case instead of samplesize. I suspect the effectiveness will decrease, at a certain level since the average game length on these samples were ~19 moves.  
 
 ## Calculation per move graph
 
@@ -80,9 +84,6 @@ Having to calculate 40 moves instead of 80 is around double the speed. The insta
 
 ## Improvements
 The algorithm can be made way better, mostly in the evaluation calculations. At the moment it only recognizes a win or a loss for its point total. Additional values for evaluation could include:
-* Piece Count: Evaluate the number of pieces on the board for both players. Typically, having more pieces on the board is advantageous, so you can assign higher values to states where the AI player has more pieces.
-
-* Threats: Detect potential winning positions for both the AI player and the opponent. Assign higher values to states where the AI player has more threats and lower values to states where the opponent has more threats.
 
 * Open Lines: Assess the number of open lines (rows, columns, and diagonals) that can potentially lead to winning combinations. States with more open lines for the AI player can be assigned higher values.
 
@@ -92,7 +93,6 @@ The algorithm can be made way better, mostly in the evaluation calculations. At 
 
 * Center Control: Give importance to occupying central positions on the board, as they provide more opportunities for expansion and control. Assign higher values to states where the AI player occupies the center.
 
-* Edge Control: Consider the control of edges, which can limit the opponent's options and provide advantageous positions. Assign higher values to states where the AI player controls the edges.
 ## Conclusion
 
 
