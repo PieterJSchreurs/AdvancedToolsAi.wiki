@@ -68,11 +68,11 @@ To see how depth and samplesize relates I chose
 I chose this samplesize because a size difference of 40 should be in the middle of 61% and 74% (previous tests) of around.
 win rate and calculation time.
 
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/40dda732-13a1-4c5b-8928-768834a4bed9" height=50% width=50%/>
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/63b7c56b-2503-47d7-8aec-c742bcc46e18" height=50% width=50%/>
-<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/66a120b1-c7dc-406f-80d5-84ae52a78cd9" height=50% width=50%/>
 
 ## Analysis
-The calculation time was very interesting though, as you can see it is nearly identical for both samples. However the win percentage favors more depth in this case instead of samplesize. I suspect the effectiveness will decrease, at a certain level since the average game length on these samples were ~19 moves.  
+The calculation time was very interesting though, as you can see it is nearly identical for both samples. However the win percentage favors more depth in this case instead of samplesize. I suspect the effectiveness will decrease, at a certain level since the average game length on these samples were ~19 moves. 
 
 ## Calculation per move graph
 
@@ -80,6 +80,10 @@ As expected, once the amount of number of moves decreased the calculation per mo
 Having to calculate 40 moves instead of 80 is around double the speed. The instantaneously ones are the Greedy's agent behaviour of directly playing a winning move vs directly playing a losing move.
 
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/6626e812-bf24-4859-ada3-8574baf4f69b" height=50% width=50%/> 
+
+## 
+The win/loss/draw of a 10 depth 80 samplesize versus samplesizes respective to the X-axis. The trend you see here, that luck is still involved, there is a clear indication of samplesize vs strength.
+<img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/ead21905-ac54-4b2f-aba0-d00d24b291a5" height=50% width=50%/>
 
 
 ## Improvements
