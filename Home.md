@@ -85,9 +85,12 @@ Having to calculate 40 moves instead of 80 is around double the speed. The insta
 The win/loss/draw of a 10 depth 80 samplesize versus samplesizes respective to the X-axis. The trend you see here, that luck is still involved, there is a clear indication of samplesize vs strength.
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/ead21905-ac54-4b2f-aba0-d00d24b291a5" height=50% width=50%/>
 
+## Noteworthy
+By visually looking at the matches there were a few things that were interesting. The AI on a non-full depth search mostly favours to begin at the first node (top,left). This is probably because it's the first "best score" it encounters. This can be improved by giving a move more points if it has more free space on every tile around it, so it can play a stone at each point around it. 
+A full depth 750 samplesize was able to beat a human, calculations however took quite long. It is still dumb however, it does not prevent a win from the player if the player goes first. By connecting 3 in a row and having a free space on each side, it must place the next tile in the row. It was not able to do this reliably, it only focuses on it's own win.
 
 ## Improvements
-The algorithm can be made way better, mostly in the evaluation calculations. At the moment it only recognizes a win or a loss for its point total. Additional values for evaluation could include:
+The algorithm can be made way better, mostly in the evaluation calculations. At the moment it only recognizes a win or a loss for its point total, while not actively preventing a loss once the opponent has 3 connected stones. Additional values for evaluation could include:
 
 * Open Lines: Assess the number of open lines (rows, columns, and diagonals) that can potentially lead to winning combinations. States with more open lines for the AI player can be assigned higher values.
 
@@ -96,9 +99,6 @@ The algorithm can be made way better, mostly in the evaluation calculations. At 
 * Defense: Account for defensive positions that block the opponent's potential winning moves. Assign higher values to states where the AI player has stronger defensive positions.
 
 * Center Control: Give importance to occupying central positions on the board, as they provide more opportunities for expansion and control. Assign higher values to states where the AI player occupies the center.
-
-## Conclusion
-
 
 
 ## References
