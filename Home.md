@@ -41,17 +41,16 @@ This means double the samples.
 
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/fc124073-bedc-4955-9471-a3fe34189a46" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/0d0f8fad-f69d-4dfa-a9bd-20439b1ebf01" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/4e0990b7-f345-47df-a205-a68012952b34" height=50% width=50%/>
 
-###Analysis
+### Analysis
 
 As seen in the first graph, it's the average calculation time per move in a round. Calculated by dividing the total time taken per agent by the amount of moves. The grey lines are the difference between Agent 1 and Agent 2. The expectations is that when a samplesize doubles, the calculation time also doubles. If this was the case, the grey line would be more of a line instead instead of what this shows. The average amount of moves in a game is 19 moves. The win rate however is interesting, it "only" manages to win more slightly more than 60% of the games, while having double the calculation power. 
 
 ### Full depth 80 samplesize vs full depth 160 samplesize
-
-
+Let's see how a 
 <img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/fc124073-bedc-4955-9471-a3fe34189a46" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/96cbe2ee-2ad0-40ef-8c94-d4be953c7800" height=50% width=50%/><img src="https://github.com/PieterJSchreurs/AdvancedToolsAi/assets/12029708/6eaa010c-1b67-43c5-8883-335a7777dd6f" height=50% width=50%/>
 
 ## Analysis
-However the average deviation between two times the full depth versus one time full depth 160 is around 2.6 seconds.
+The win rate increased comparatively more in percentages than in the above mentioned scenario. This is probably the case because of the 81 available moves, a random game difference of 80 is more impactful than 20 to 40. The same expectation is concluded on how the calculation time is done. However the average deviation between two times the full depth versus one time full depth 160 is around 2.6 seconds.
 
 
 
